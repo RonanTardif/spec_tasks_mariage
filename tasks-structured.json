@@ -1,0 +1,989 @@
+{
+  "meta": {
+    "evenement": "Mariage Ronan & Lorie",
+    "date_jour_j": "2026-06-14",
+    "date_installation": "2026-06-12",
+    "version": "1.0",
+    "generé_le": "2026-06-06"
+  },
+  "membres": [
+    "Ronan",
+    "Lorie",
+    "Guillaume",
+    "Clément",
+    "Thaïs",
+    "Léa",
+    "Tristan",
+    "Pierre",
+    "Quentin",
+    "Pablo",
+    "Frédéric",
+    "Maryline",
+    "Nolwenn",
+    "Jean-Paul",
+    "Sophie",
+    "Alilé",
+    "Alix"
+  ],
+  "responsables_cles": [
+    {
+      "role": "Orga / Logistique",
+      "membres": [
+        "Guillaume",
+        "Clément"
+      ]
+    },
+    {
+      "role": "Animations",
+      "membres": [
+        "Thaïs",
+        "Léa"
+      ]
+    },
+    {
+      "role": "Volants (invités / taxis / infos)",
+      "membres": [
+        "Tristan",
+        "Pierre"
+      ]
+    }
+  ],
+  "zones": [
+    "Château",
+    "Orangerie",
+    "Jardin à la française",
+    "Chapelle",
+    "Vin d'honneur",
+    "Saloon",
+    "Piscine",
+    "Coin chill"
+  ],
+  "jours": [
+    {
+      "id": "jeudi",
+      "label": "Jeudi — Préparation",
+      "macro_taches": [
+        {
+          "id": "jeu-01",
+          "titre": "Récup déco Saint-Nazaire",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Extérieur",
+          "assignes": [
+            "Ronan"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "jeu-02",
+          "titre": "Récup enceinte photographe",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Extérieur",
+          "assignes": [
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "jeu-03",
+          "titre": "Courses vendredi soir & boissons",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Extérieur",
+          "assignes": [
+            "Ronan",
+            "Lorie"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "jeu-04",
+          "titre": "Déposer déco fleuriste",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Extérieur",
+          "assignes": [
+            "Lorie",
+            "Jean-Paul"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "jeu-05",
+          "titre": "Récup rocking chair / affaires L'Aiguillon",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Extérieur",
+          "assignes": [],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        }
+      ]
+    },
+    {
+      "id": "vendredi",
+      "label": "Vendredi — Installation (Jour J app)",
+      "macro_taches": [
+        {
+          "id": "ven-01",
+          "titre": "Récupération Cave des Chouans",
+          "heure_debut": "08:00",
+          "heure_fin": "12:00",
+          "zone": "Extérieur",
+          "assignes": [
+            "Guillaume",
+            "Quentin"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "ven-02",
+          "titre": "Chargement camion coin chill",
+          "heure_debut": "08:00",
+          "heure_fin": "12:00",
+          "zone": "Coin chill",
+          "assignes": [
+            "Frédéric",
+            "Clément",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "ven-03",
+          "titre": "Récupération clés + brief global",
+          "heure_debut": "13:50",
+          "heure_fin": "14:00",
+          "zone": "Château",
+          "assignes": [
+            "Ronan",
+            "Lorie",
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": "Ronan en lead. Lorie si elle n'est pas en train de récupérer le drive.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-04",
+          "titre": "Stockage boissons chambre froide",
+          "heure_debut": "14:00",
+          "heure_fin": "14:30",
+          "zone": "Château",
+          "assignes": [
+            "Quentin",
+            "Guillaume",
+            "Tristan",
+            "Frédéric",
+            "Maryline"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": [
+            {
+              "id": "ven-04a",
+              "titre": "Champagne + champagne sans alcool + Pouilly → chambre froide",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-04b",
+              "titre": "Rosé / blanc Cave des Chouans → Château",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-04c",
+              "titre": "Vin rouge → à vérifier avec L. Riou",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-04d",
+              "titre": "Sirops → chambre froide",
+              "assignes": [],
+              "statut": "à faire"
+            }
+          ]
+        },
+        {
+          "id": "ven-05",
+          "titre": "Déchargement camion — reste du matériel",
+          "heure_debut": "14:30",
+          "heure_fin": "15:00",
+          "zone": "Coin chill",
+          "assignes": [
+            "Frédéric",
+            "Maryline"
+          ],
+          "statut": "à faire",
+          "note": "Tout au coin chill SAUF : bar à l'endroit prévu (Ronan sait), signalétique reste dans le camion.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-06",
+          "titre": "Accueil invités hébergés",
+          "heure_debut": "14:15",
+          "heure_fin": "15:00",
+          "zone": "Château",
+          "assignes": [
+            "Nolwenn"
+          ],
+          "statut": "à faire",
+          "note": "Nolwenn récupère Amaya, Etienne, Clélia & Diane à Bournezeau à 14h09. Orientation : lieux, sacs sous le préau, piscine. Chambres prêtes à 15h.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-07",
+          "titre": "Rangement courses (hors eau & vin mariage)",
+          "heure_debut": "14:15",
+          "heure_fin": "15:00",
+          "zone": "Château",
+          "assignes": [
+            "Lorie",
+            "Léa",
+            "Clément",
+            "Nolwenn"
+          ],
+          "statut": "à faire",
+          "note": "Lorie en lead. Post-its 'ne pas toucher' sur nourriture/boissons réservées (apéro vendredi, petit-déj samedi, lunch samedi). Boissons VH et bal → chambre froide restaurant.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-08",
+          "titre": "Vérification chambres + welcome packs",
+          "heure_debut": "14:30",
+          "heure_fin": "15:00",
+          "zone": "Château",
+          "assignes": [
+            "Lorie",
+            "Thaïs"
+          ],
+          "statut": "à faire",
+          "note": "Lorie en lead. Disposition welcome pack, PQ, savon, éponge, liquide vaisselle. 1 personne en repérage des lieux.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-09",
+          "titre": "Installation sono piscine",
+          "heure_debut": "14:45",
+          "heure_fin": "15:00",
+          "zone": "Piscine",
+          "assignes": [
+            "Tristan",
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": "Tristan en lead.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-10",
+          "titre": "Installation tireuse à bière",
+          "heure_debut": "14:45",
+          "heure_fin": "15:00",
+          "zone": "Piscine",
+          "assignes": [
+            "Tristan",
+            "Quentin"
+          ],
+          "statut": "à faire",
+          "note": "Tristan en lead. Quentin gère CO₂ / pression / froid.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-11",
+          "titre": "Orientation chambres + annonce piscine ouverte",
+          "heure_debut": "15:00",
+          "heure_fin": null,
+          "zone": "Château",
+          "assignes": [
+            "Tristan",
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": "Lorie ou Thaïs doit confirmer à Guillaume/Tristan que les chambres sont OK avant.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-12",
+          "titre": "Installation signalétique",
+          "heure_debut": "15:00",
+          "heure_fin": "16:00",
+          "zone": "Jardin à la française",
+          "assignes": [
+            "Frédéric"
+          ],
+          "statut": "à faire",
+          "note": "Signalétique récupérée dans le camion.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-13",
+          "titre": "Installation coin chill",
+          "heure_debut": "15:00",
+          "heure_fin": "16:00",
+          "zone": "Coin chill",
+          "assignes": [
+            "Ronan",
+            "Frédéric",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": [
+            {
+              "id": "ven-13a",
+              "titre": "Mange-debout",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-13b",
+              "titre": "Lumières",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-13c",
+              "titre": "Zones chill / mobilier",
+              "assignes": [],
+              "statut": "à faire"
+            }
+          ]
+        },
+        {
+          "id": "ven-14",
+          "titre": "Décoration & installation salle",
+          "heure_debut": "15:00",
+          "heure_fin": "17:00",
+          "zone": "Orangerie",
+          "assignes": [
+            "Lorie",
+            "Sophie",
+            "Léa",
+            "Thaïs",
+            "Clément"
+          ],
+          "statut": "à faire",
+          "note": "Lorie en lead.",
+          "micro_taches": [
+            {
+              "id": "ven-14a",
+              "titre": "Installation miroir + marouflage autocollant",
+              "assignes": [
+                "Jean-Paul",
+                "Lorie"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-14b",
+              "titre": "Technique son/lumière salle",
+              "assignes": [
+                "Jean-Paul",
+                "Guillaume"
+              ],
+              "statut": "à faire"
+            }
+          ]
+        },
+        {
+          "id": "ven-15",
+          "titre": "Préparation cocktails",
+          "heure_debut": "15:00",
+          "heure_fin": "16:30",
+          "zone": "Vin d'honneur",
+          "assignes": [
+            "Maryline",
+            "Nolwenn",
+            "Léa"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": [
+            {
+              "id": "ven-15a",
+              "titre": "Gin tonic concombre",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-15b",
+              "titre": "Mojito (faux sirops de sucre)",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-15c",
+              "titre": "Mocktail",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-15d",
+              "titre": "Punch",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "ven-15e",
+              "titre": "Eaux détox / citronnade",
+              "assignes": [],
+              "statut": "à faire"
+            }
+          ]
+        },
+        {
+          "id": "ven-16",
+          "titre": "Ambiance guinguette",
+          "heure_debut": "15:00",
+          "heure_fin": "16:30",
+          "zone": "Jardin à la française",
+          "assignes": [
+            "Guillaume",
+            "Quentin",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "ven-17",
+          "titre": "Décoration chapelle",
+          "heure_debut": "16:00",
+          "heure_fin": "17:30",
+          "zone": "Chapelle",
+          "assignes": [
+            "Lorie",
+            "Sophie",
+            "Jean-Paul"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "ven-18",
+          "titre": "Vérification glaçons",
+          "heure_debut": "16:00",
+          "heure_fin": null,
+          "zone": null,
+          "assignes": [],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "ven-19",
+          "titre": "🎉 PAUSE FUN — Trinquer à la piscine",
+          "heure_debut": "17:00",
+          "heure_fin": "17:30",
+          "zone": "Piscine",
+          "assignes": [
+            "tous"
+          ],
+          "statut": "à faire",
+          "note": "TOUT LE MONDE TRINQUE À LA PISCINE 🍹 Musique + détente + photos + chill. Moment OFF officiel du planning.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-20",
+          "titre": "⏳ BUFFER — imprévus / pause",
+          "heure_debut": "17:30",
+          "heure_fin": "18:00",
+          "zone": null,
+          "assignes": [],
+          "statut": "à faire",
+          "note": "Marge pour retards et imprévus.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-21",
+          "titre": "Déplacement tireuse vers emplacement soirée",
+          "heure_debut": "18:30",
+          "heure_fin": "19:15",
+          "zone": "Vin d'honneur",
+          "assignes": [
+            "Quentin",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": "Vérif pression + froid après déplacement.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-22",
+          "titre": "Food Truck — installation & coordination",
+          "heure_debut": "20:00",
+          "heure_fin": "23:00",
+          "zone": "Jardin à la française",
+          "assignes": [
+            "Guillaume",
+            "Clément"
+          ],
+          "statut": "à faire",
+          "note": "Emplacement + circulation invités. Coordination prestataire food truck.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-23",
+          "titre": "Bar soirée",
+          "heure_debut": "20:00",
+          "heure_fin": "23:00",
+          "zone": "Vin d'honneur",
+          "assignes": [
+            "Quentin",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": "Réassort glace + softs + vin.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-24",
+          "titre": "Ambiance musicale soirée",
+          "heure_debut": "20:00",
+          "heure_fin": "23:00",
+          "zone": "Jardin à la française",
+          "assignes": [
+            "Thaïs",
+            "Léa"
+          ],
+          "statut": "à faire",
+          "note": "Micro / transitions.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-25",
+          "titre": "Gestion invités — orientation & taxis soirée",
+          "heure_debut": "20:00",
+          "heure_fin": "23:00",
+          "zone": null,
+          "assignes": [
+            "Tristan",
+            "Pierre"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "ven-26",
+          "titre": "🎉 PAUSE FUN — Blind Test & discours",
+          "heure_debut": "20:30",
+          "heure_fin": null,
+          "zone": null,
+          "assignes": [
+            "tous"
+          ],
+          "statut": "à faire",
+          "note": "BLIND TEST 🎧 — mini discours / rire / moment chill. Zone déconnexion du planning.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-27",
+          "titre": "Mot des mariés",
+          "heure_debut": "21:30",
+          "heure_fin": null,
+          "zone": null,
+          "assignes": [
+            "Ronan",
+            "Lorie"
+          ],
+          "statut": "à faire",
+          "note": "Infos lendemain + saloon.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-28",
+          "titre": "Fermeture saloon & bar couche-tard",
+          "heure_debut": "23:00",
+          "heure_fin": "01:00",
+          "zone": "Saloon",
+          "assignes": [
+            "Guillaume",
+            "Clément",
+            "Pablo",
+            "Quentin"
+          ],
+          "statut": "à faire",
+          "note": "Guillaume : bar couche-tard + musique fin de soirée.",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-04a",
+          "titre": "Champagne + champagne sans alcool + Pouilly → chambre froide",
+          "heure_debut": "14:00",
+          "heure_fin": "14:30",
+          "zone": "Château",
+          "assignes": [
+            "Quentin",
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "parente": "ven-04",
+          "micro_taches": []
+        },
+        {
+          "id": "ven-04b",
+          "titre": "Rosé / blanc Cave des Chouans → Château",
+          "heure_debut": "14:00",
+          "heure_fin": "14:30",
+          "zone": "Château",
+          "assignes": [
+            "Tristan",
+            "Frédéric"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "parente": "ven-04",
+          "micro_taches": []
+        }
+      ]
+    },
+    {
+      "id": "samedi",
+      "label": "Samedi — Jour J (Mariage)",
+      "macro_taches": [
+        {
+          "id": "sam-01",
+          "titre": "Fleuriste — récupération",
+          "heure_debut": "09:00",
+          "heure_fin": null,
+          "zone": "Extérieur",
+          "assignes": [
+            "Jean-Paul",
+            "Sophie"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "sam-02",
+          "titre": "Fleurissement église",
+          "heure_debut": "10:00",
+          "heure_fin": null,
+          "zone": "Chapelle",
+          "assignes": [
+            "Alilé",
+            "Alix",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "sam-03",
+          "titre": "Cérémonie — coordination générale",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Chapelle",
+          "assignes": [
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": [
+            {
+              "id": "sam-03a",
+              "titre": "Timing global cérémonie",
+              "assignes": [
+                "Guillaume"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03b",
+              "titre": "Animations cérémonie",
+              "assignes": [
+                "Thaïs",
+                "Léa"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03c",
+              "titre": "Gestion invités cérémonie",
+              "assignes": [
+                "Tristan",
+                "Pierre"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03d",
+              "titre": "Cônes olivier",
+              "assignes": [
+                "Pablo",
+                "Alilé"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03e",
+              "titre": "Balayage église",
+              "assignes": [
+                "Clément"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03f",
+              "titre": "Photos cérémonie",
+              "assignes": [
+                "Tristan",
+                "Pierre"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03g",
+              "titre": "Musique entrée Ronan",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03h",
+              "titre": "Musique entrée Lorie",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-03i",
+              "titre": "Chant sortie",
+              "assignes": [],
+              "statut": "à faire"
+            }
+          ]
+        },
+        {
+          "id": "sam-04",
+          "titre": "Retour domaine — accueil & coordination",
+          "heure_debut": "16:00",
+          "heure_fin": null,
+          "zone": "Château",
+          "assignes": [
+            "Tristan",
+            "Pierre",
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "sam-05",
+          "titre": "Rafraîchissements retour domaine",
+          "heure_debut": "16:00",
+          "heure_fin": null,
+          "zone": "Vin d'honneur",
+          "assignes": [
+            "Léa",
+            "Quentin",
+            "Pablo"
+          ],
+          "statut": "à faire",
+          "note": "Bar sirops : Léa. Réassort boissons : Quentin + Pablo.",
+          "micro_taches": []
+        },
+        {
+          "id": "sam-06",
+          "titre": "Photos de groupe",
+          "heure_debut": "16:00",
+          "heure_fin": "16:30",
+          "zone": "Jardin à la française",
+          "assignes": [
+            "Guillaume",
+            "Tristan",
+            "Pierre"
+          ],
+          "statut": "à faire",
+          "note": "30 min max pour photos groupes. 30 min pour photos mariés.",
+          "micro_taches": []
+        },
+        {
+          "id": "sam-07",
+          "titre": "Vin d'honneur",
+          "heure_debut": "17:00",
+          "heure_fin": null,
+          "zone": "Vin d'honneur",
+          "assignes": [],
+          "statut": "à faire",
+          "note": "Musique prête. Installation invités.",
+          "micro_taches": []
+        },
+        {
+          "id": "sam-08",
+          "titre": "Discours parents",
+          "heure_debut": "18:00",
+          "heure_fin": null,
+          "zone": "Vin d'honneur",
+          "assignes": [
+            "Thaïs",
+            "Léa"
+          ],
+          "statut": "à faire",
+          "note": "Micro + DJ.",
+          "micro_taches": []
+        },
+        {
+          "id": "sam-09",
+          "titre": "Lancer de bouquet",
+          "heure_debut": "19:15",
+          "heure_fin": null,
+          "zone": "Jardin à la française",
+          "assignes": [
+            "Pierre",
+            "Tristan"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "sam-10",
+          "titre": "Repas de soirée",
+          "heure_debut": "20:00",
+          "heure_fin": "23:00",
+          "zone": "Orangerie",
+          "assignes": [],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": [
+            {
+              "id": "sam-10a",
+              "titre": "Entrée enfants",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-10b",
+              "titre": "Entrée mariés",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-10c",
+              "titre": "Repas",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-10d",
+              "titre": "Discours témoins",
+              "assignes": [],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-10e",
+              "titre": "Animations repas",
+              "assignes": [
+                "Thaïs",
+                "Léa"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-10f",
+              "titre": "DJ",
+              "assignes": [],
+              "statut": "à faire"
+            }
+          ]
+        },
+        {
+          "id": "sam-11",
+          "titre": "Gâteau + musique",
+          "heure_debut": "23:15",
+          "heure_fin": null,
+          "zone": "Orangerie",
+          "assignes": [
+            "Thaïs",
+            "Guillaume"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": []
+        },
+        {
+          "id": "sam-12",
+          "titre": "Ouverture de bal",
+          "heure_debut": "23:45",
+          "heure_fin": null,
+          "zone": "Saloon",
+          "assignes": [
+            "Thaïs"
+          ],
+          "statut": "à faire",
+          "note": "Coordination DJ + Thaïs.",
+          "micro_taches": []
+        },
+        {
+          "id": "sam-13",
+          "titre": "Fin de soirée — gestion flux & ambiance",
+          "heure_debut": null,
+          "heure_fin": null,
+          "zone": "Saloon",
+          "assignes": [
+            "Guillaume",
+            "Clément",
+            "Quentin",
+            "Pablo",
+            "Tristan",
+            "Pierre"
+          ],
+          "statut": "à faire",
+          "note": null,
+          "micro_taches": [
+            {
+              "id": "sam-13a",
+              "titre": "Gestion flux invités",
+              "assignes": [
+                "Guillaume",
+                "Clément"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-13b",
+              "titre": "Ambiance fin de soirée",
+              "assignes": [
+                "Quentin",
+                "Pablo"
+              ],
+              "statut": "à faire"
+            },
+            {
+              "id": "sam-13c",
+              "titre": "Taxis / invités fin de soirée",
+              "assignes": [
+                "Tristan",
+                "Pierre"
+              ],
+              "statut": "à faire"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
